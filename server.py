@@ -1,3 +1,5 @@
+#Ayelen Rojas Comision E - 2do cuatrimestre 2025
+
 import socket
 import sqlite3
 from datetime import datetime
